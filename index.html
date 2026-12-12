@@ -20,6 +20,14 @@
 
     <!-- Main CSS -->
     <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* Project filter visibility */
+        .project-card.hidden {
+            display: none !important;
+        }
+    </style>
+
 </head>
 <body>
 
@@ -1164,88 +1172,28 @@
 ========================================================= -->
 
 <section class="projects section" id="projects">
-
     <div class="container">
 
-
         <div class="section-heading reveal">
-
-            <span class="section-label">
-                Selected Work
-            </span>
-
-
-            <h2>
-
-                Projects &amp;
-                <span>
-                    Real-World Work
-                </span>
-
-            </h2>
-
-
+            <span class="section-label">Selected Work</span>
+            <h2>Projects &amp; <span>Real-World Work</span></h2>
             <p>
-
-                A selection of WordPress, WooCommerce, frontend
-                and performance-focused work I've worked on.
-
+                A selection of live WordPress websites, custom Gutenberg and ACF
+                builds, page-builder projects, and WooCommerce experiences.
             </p>
-
         </div>
 
-
-
-        <!-- PROJECT FILTERS -->
-
-        <div class="project-filters reveal">
-
-            <button class="filter-btn active" data-filter="all" type="button">
-                All
-            </button>
-
-
-            <button class="filter-btn" data-filter="wordpress" type="button">
-                WordPress
-            </button>
-
-
-            <button class="filter-btn" data-filter="gutenberg" type="button">
-                Gutenberg
-            </button>
-
-
-            <button class="filter-btn" data-filter="elementor" type="button">
-                Elementor
-            </button>
-
-
-            <button class="filter-btn" data-filter="woocommerce" type="button">
-                WooCommerce
-            </button>
-
-
-            <button class="filter-btn" data-filter="frontend" type="button">
-                Frontend
-            </button>
-
-
-            <button class="filter-btn" data-filter="performance" type="button">
-                Performance
-            </button>
-
+        <div class="project-filters reveal" role="group" aria-label="Filter projects">
+            <button class="filter-btn active" data-filter="all" type="button" aria-pressed="true">All</button>
+            <button class="filter-btn" data-filter="wordpress" type="button" aria-pressed="false">WordPress</button>
+            <button class="filter-btn" data-filter="gutenberg" type="button" aria-pressed="false">Gutenberg</button>
+            <button class="filter-btn" data-filter="elementor" type="button" aria-pressed="false">Elementor</button>
+            <button class="filter-btn" data-filter="woocommerce" type="button" aria-pressed="false">WooCommerce</button>
+            <button class="filter-btn" data-filter="wpbakery" type="button" aria-pressed="false">WPBakery</button>
+            <button class="filter-btn" data-filter="acf" type="button" aria-pressed="false">Custom Website / ACF</button>
         </div>
-
-
-
-        <div class="projects-grid" id="projectsGrid">
-
-
-            <!-- =================================================
-                 PROJECT 01 — AHMED OUF
-            ================================================== -->
-
-            <article class="project-card reveal" data-category="wordpress">
+<div class="projects-grid" id="projectsGrid">
+<article class="project-card reveal" data-category="wordpress elementor">
 
                 <div class="project-image">
 
@@ -1265,9 +1213,7 @@
 
                 <div class="project-content">
 
-                    <span class="project-category">
-                        WordPress
-                    </span>
+                    <span class="project-category">WordPress · Elementor</span>
 
 
                     <h3>
@@ -1308,13 +1254,7 @@
 
             </article>
 
-
-
-            <!-- =================================================
-                 PROJECT 02 — ISLAMIC RELIEF
-            ================================================== -->
-
-            <article class="project-card reveal" data-category="performance">
+<article class="project-card reveal" data-category="wordpress">
 
                 <div class="project-image">
 
@@ -1334,9 +1274,7 @@
 
                 <div class="project-content">
 
-                    <span class="project-category">
-                        Performance Optimization
-                    </span>
+                    <span class="project-category">WordPress</span>
 
 
                     <h3>
@@ -1377,425 +1315,7 @@
 
             </article>
 
-
-
-            <!-- =================================================
-                 PROJECT 03 — GITHEME
-            ================================================== -->
-
-            <article class="project-card reveal" data-category="gutenberg">
-
-                <div class="project-image">
-
-                    <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Custom Gutenberg WordPress theme">
-
-
-                    <div class="project-overlay">
-
-                        <a href="#" class="project-link" aria-label="GiTheme project">
-                            ↗
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <div class="project-content">
-
-                    <span class="project-category">
-                        Gutenberg / WordPress
-                    </span>
-
-
-                    <h3>
-                        GiTheme — Custom Gutenberg Theme
-                    </h3>
-
-
-                    <p>
-
-                        A custom WordPress theme focused on Gutenberg
-                        and reusable block-based development.
-
-                    </p>
-
-
-                    <div class="project-tech">
-
-                        <span>
-                            WordPress
-                        </span>
-
-                        <span>
-                            Gutenberg
-                        </span>
-
-                        <span>
-                            ACF
-                        </span>
-
-                        <span>
-                            PHP
-                        </span>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-
-
-            <!-- =================================================
-                 PROJECT 04 — WOOCOMMERCE
-            ================================================== -->
-
-            <article class="project-card reveal" data-category="woocommerce">
-
-                <div class="project-image">
-
-                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="WooCommerce ecommerce website">
-
-
-                    <div class="project-overlay">
-
-                        <a href="#" class="project-link" aria-label="WooCommerce project">
-                            ↗
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <div class="project-content">
-
-                    <span class="project-category">
-                        WooCommerce
-                    </span>
-
-
-                    <h3>
-                        WooCommerce Shop Experience
-                    </h3>
-
-
-                    <p>
-
-                        Custom ecommerce work involving shop layouts,
-                        product archives, filters, brands pages and
-                        responsive WooCommerce interfaces.
-
-                    </p>
-
-
-                    <div class="project-tech">
-
-                        <span>
-                            WooCommerce
-                        </span>
-
-                        <span>
-                            Filter Everything
-                        </span>
-
-                        <span>
-                            Elementor
-                        </span>
-
-                        <span>
-                            FunnelKit
-                        </span>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-
-
-            <!-- =================================================
-                 PROJECT 05 — ELEMENTOR FILTER
-            ================================================== -->
-
-            <article class="project-card reveal" data-category="elementor">
-
-                <div class="project-image">
-
-                    <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Elementor responsive filter interface">
-
-
-                    <div class="project-overlay">
-
-                        <a href="#" class="project-link" aria-label="Elementor filter project">
-                            ↗
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <div class="project-content">
-
-                    <span class="project-category">
-                        Elementor
-                    </span>
-
-
-                    <h3>
-                        Responsive Mobile Filter Drawer
-                    </h3>
-
-
-                    <p>
-
-                        Custom mobile filter interface with sliding
-                        overlay behavior, responsive styling and
-                        dynamic Filter Everything integration.
-
-                    </p>
-
-
-                    <div class="project-tech">
-
-                        <span>
-                            Elementor
-                        </span>
-
-                        <span>
-                            CSS
-                        </span>
-
-                        <span>
-                            JavaScript
-                        </span>
-
-                        <span>
-                            WordPress
-                        </span>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-
-
-            <!-- =================================================
-                 PROJECT 06 — CUSTOM BLOCKS
-            ================================================== -->
-
-            <article class="project-card reveal" data-category="gutenberg">
-
-                <div class="project-image">
-
-                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Custom WordPress Gutenberg blocks">
-
-
-                    <div class="project-overlay">
-
-                        <a href="#" class="project-link" aria-label="Custom Gutenberg blocks project">
-                            ↗
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <div class="project-content">
-
-                    <span class="project-category">
-                        Gutenberg / ACF
-                    </span>
-
-
-                    <h3>
-                        Custom Gutenberg Block Library
-                    </h3>
-
-
-                    <p>
-
-                        Reusable custom WordPress blocks including
-                        cards, tabs, dynamic content sections and
-                        custom field-driven components.
-
-                    </p>
-
-
-                    <div class="project-tech">
-
-                        <span>
-                            Gutenberg
-                        </span>
-
-                        <span>
-                            ACF
-                        </span>
-
-                        <span>
-                            PHP
-                        </span>
-
-                        <span>
-                            CSS
-                        </span>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-
-
-            <!-- =================================================
-                 PROJECT 07 — WEBSITE TROUBLESHOOTING
-            ================================================== -->
-
-            <article class="project-card reveal" data-category="wordpress">
-
-                <div class="project-image">
-
-                    <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="WordPress website troubleshooting">
-
-
-                    <div class="project-overlay">
-
-                        <a href="#" class="project-link" aria-label="WordPress troubleshooting project">
-                            ↗
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <div class="project-content">
-
-                    <span class="project-category">
-                        WordPress
-                    </span>
-
-
-                    <h3>
-                        WordPress Builder Troubleshooting
-                    </h3>
-
-
-                    <p>
-
-                        Diagnosing and fixing legacy WordPress builder,
-                        layout, plugin compatibility and content editing
-                        issues on existing websites.
-
-                    </p>
-
-
-                    <div class="project-tech">
-
-                        <span>
-                            WordPress
-                        </span>
-
-                        <span>
-                            PHP
-                        </span>
-
-                        <span>
-                            CSS
-                        </span>
-
-                        <span>
-                            JavaScript
-                        </span>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-
-
-            <!-- =================================================
-                 PROJECT 08 — CUSTOM FRONTEND
-            ================================================== -->
-
-            <article class="project-card reveal" data-category="frontend">
-
-                <div class="project-image">
-
-                    <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Modern frontend website development">
-
-
-                    <div class="project-overlay">
-
-                        <a href="#" class="project-link" aria-label="Frontend development project">
-                            ↗
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <div class="project-content">
-
-                    <span class="project-category">
-                        Frontend Development
-                    </span>
-
-
-                    <h3>
-                        Responsive Frontend Interfaces
-                    </h3>
-
-
-                    <p>
-
-                        Modern responsive interfaces built from designs
-                        using semantic HTML, CSS, JavaScript and
-                        responsive layout techniques.
-
-                    </p>
-
-
-                    <div class="project-tech">
-
-                        <span>
-                            HTML
-                        </span>
-
-                        <span>
-                            CSS
-                        </span>
-
-                        <span>
-                            JavaScript
-                        </span>
-
-                        <span>
-                            Bootstrap
-                        </span>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-
-            <!-- =================================================
-                 ADDITIONAL PROJECT 09 — MY PILLOW MISAPPEARED
-            ================================================== -->
-
-            <article class="project-card reveal" data-category="wordpress">
+<article class="project-card reveal" data-category="wordpress elementor">
 
                 <div class="project-image">
 
@@ -1813,9 +1333,7 @@
 
                 <div class="project-content">
 
-                    <span class="project-category">
-                        WordPress
-                    </span>
+                    <span class="project-category">WordPress · Elementor</span>
 
                     <h3>
                         My Pillow Misappeared
@@ -1846,12 +1364,7 @@
 
             </article>
 
-
-            <!-- =================================================
-                 ADDITIONAL PROJECT 10 — DRINKFACTS AUSTRALIA
-            ================================================== -->
-
-            <article class="project-card reveal" data-category="wordpress">
+<article class="project-card reveal" data-category="wordpress elementor">
 
                 <div class="project-image">
 
@@ -1869,9 +1382,7 @@
 
                 <div class="project-content">
 
-                    <span class="project-category">
-                        WordPress
-                    </span>
+                    <span class="project-category">WordPress · Elementor</span>
 
                     <h3>
                         DrinkFacts Australia
@@ -1902,12 +1413,7 @@
 
             </article>
 
-
-            <!-- =================================================
-                 ADDITIONAL PROJECT 11 — AFECC
-            ================================================== -->
-
-            <article class="project-card reveal" data-category="wordpress">
+<article class="project-card reveal" data-category="wordpress gutenberg">
 
                 <div class="project-image">
 
@@ -1925,9 +1431,7 @@
 
                 <div class="project-content">
 
-                    <span class="project-category">
-                        WordPress
-                    </span>
+                    <span class="project-category">WordPress · Gutenberg</span>
 
                     <h3>
                         AFECC
@@ -1958,12 +1462,7 @@
 
             </article>
 
-
-            <!-- =================================================
-                 ADDITIONAL PROJECT 12 — ISLAMIC RELIEF AUSTRALIA – DAILY GIVING
-            ================================================== -->
-
-            <article class="project-card reveal" data-category="wordpress">
+<article class="project-card reveal" data-category="wordpress elementor">
 
                 <div class="project-image">
 
@@ -1981,9 +1480,7 @@
 
                 <div class="project-content">
 
-                    <span class="project-category">
-                        WordPress
-                    </span>
+                    <span class="project-category">WordPress · Elementor</span>
 
                     <h3>
                         Islamic Relief Australia – Daily Giving
@@ -2014,12 +1511,7 @@
 
             </article>
 
-
-            <!-- =================================================
-                 ADDITIONAL PROJECT 13 — BKVIBRO
-            ================================================== -->
-
-            <article class="project-card reveal" data-category="wordpress">
+<article class="project-card reveal" data-category="wordpress wpbakery">
 
                 <div class="project-image">
 
@@ -2037,9 +1529,7 @@
 
                 <div class="project-content">
 
-                    <span class="project-category">
-                        WordPress
-                    </span>
+                    <span class="project-category">WordPress · WPBakery</span>
 
                     <h3>
                         BKVibro
@@ -2070,12 +1560,7 @@
 
             </article>
 
-
-            <!-- =================================================
-                 ADDITIONAL PROJECT 14 — SETPOINT
-            ================================================== -->
-
-            <article class="project-card reveal" data-category="wordpress">
+<article class="project-card reveal" data-category="wordpress acf">
 
                 <div class="project-image">
 
@@ -2093,9 +1578,7 @@
 
                 <div class="project-content">
 
-                    <span class="project-category">
-                        WordPress
-                    </span>
+                    <span class="project-category">WordPress · ACF</span>
 
                     <h3>
                         SETPOINT
@@ -2126,12 +1609,7 @@
 
             </article>
 
-
-            <!-- =================================================
-                 ADDITIONAL PROJECT 15 — M3 BRAND
-            ================================================== -->
-
-            <article class="project-card reveal" data-category="frontend">
+<article class="project-card reveal" data-category="custom">
 
                 <div class="project-image">
 
@@ -2149,9 +1627,7 @@
 
                 <div class="project-content">
 
-                    <span class="project-category">
-                        Frontend
-                    </span>
+                    <span class="project-category">Custom Website</span>
 
                     <h3>
                         M3 Brand
@@ -2182,12 +1658,7 @@
 
             </article>
 
-
-            <!-- =================================================
-                 ADDITIONAL PROJECT 16 — SETPOINT – SERVICES & SUPPORT
-            ================================================== -->
-
-            <article class="project-card reveal" data-category="wordpress">
+<article class="project-card reveal" data-category="wordpress acf">
 
                 <div class="project-image">
 
@@ -2205,9 +1676,7 @@
 
                 <div class="project-content">
 
-                    <span class="project-category">
-                        WordPress
-                    </span>
+                    <span class="project-category">WordPress · ACF</span>
 
                     <h3>
                         SETPOINT – Services & Support
@@ -2238,12 +1707,7 @@
 
             </article>
 
-
-            <!-- =================================================
-                 ADDITIONAL PROJECT 17 — HTC GAS
-            ================================================== -->
-
-            <article class="project-card reveal" data-category="wordpress">
+<article class="project-card reveal" data-category="wordpress elementor">
 
                 <div class="project-image">
 
@@ -2261,9 +1725,7 @@
 
                 <div class="project-content">
 
-                    <span class="project-category">
-                        WordPress
-                    </span>
+                    <span class="project-category">WordPress · Elementor</span>
 
                     <h3>
                         HTC Gas
@@ -2294,12 +1756,7 @@
 
             </article>
 
-
-            <!-- =================================================
-                 ADDITIONAL PROJECT 18 — RICHMOND PARK ASSOCIATES
-            ================================================== -->
-
-            <article class="project-card reveal" data-category="wordpress">
+<article class="project-card reveal" data-category="wordpress">
 
                 <div class="project-image">
 
@@ -2317,9 +1774,7 @@
 
                 <div class="project-content">
 
-                    <span class="project-category">
-                        WordPress
-                    </span>
+                    <span class="project-category">WordPress</span>
 
                     <h3>
                         Richmond Park Associates
@@ -2350,12 +1805,7 @@
 
             </article>
 
-
-            <!-- =================================================
-                 ADDITIONAL PROJECT 19 — GREENWICH PILATES
-            ================================================== -->
-
-            <article class="project-card reveal" data-category="wordpress">
+<article class="project-card reveal" data-category="wordpress elementor">
 
                 <div class="project-image">
 
@@ -2373,9 +1823,7 @@
 
                 <div class="project-content">
 
-                    <span class="project-category">
-                        WordPress
-                    </span>
+                    <span class="project-category">WordPress · Elementor</span>
 
                     <h3>
                         Greenwich Pilates
@@ -2406,12 +1854,7 @@
 
             </article>
 
-
-            <!-- =================================================
-                 ADDITIONAL PROJECT 20 — ISLAMIC RELIEF SINGAPORE
-            ================================================== -->
-
-            <article class="project-card reveal" data-category="wordpress">
+<article class="project-card reveal" data-category="wordpress wpbakery">
 
                 <div class="project-image">
 
@@ -2429,9 +1872,7 @@
 
                 <div class="project-content">
 
-                    <span class="project-category">
-                        WordPress
-                    </span>
+                    <span class="project-category">WordPress · WPBakery</span>
 
                     <h3>
                         Islamic Relief Singapore
@@ -2462,10 +1903,36 @@
 
             </article>
 
+
+            <!-- ISLAM DEWSBURY — WORDPRESS / ELEMENTOR / WOOCOMMERCE -->
+            <article class="project-card reveal" data-category="wordpress elementor woocommerce">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
+                         alt="Islam Dewsbury WooCommerce website">
+                    <div class="project-overlay">
+                        <a href="https://islamdewsbury.org.uk/" class="project-link"
+                           target="_blank" rel="noopener noreferrer"
+                           aria-label="View Islam Dewsbury website">↗</a>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <span class="project-category">WordPress · Elementor · WooCommerce</span>
+                    <h3>Islam Dewsbury</h3>
+                    <p>
+                        A WordPress ecommerce website built with Elementor and
+                        WooCommerce, combining content pages with an online shop.
+                    </p>
+                    <div class="project-tech">
+                        <span>WordPress</span>
+                        <span>Elementor</span>
+                        <span>WooCommerce</span>
+                        <span>Responsive Design</span>
+                    </div>
+                </div>
+            </article>
+
         </div>
-
     </div>
-
 </section>
 
 
@@ -3459,57 +2926,34 @@
 
 <button id="backToTop" class="back-to-top" aria-label="Back to top" type="button">
     ↑</button>
-    <button id="backToTop" class="back-to-top" aria-label="Back to top" type="button">
-    ↑</button>
 
 <!-- =========================================================
      JAVASCRIPT
 ========================================================= -->
 <script>
 document.addEventListener("DOMContentLoaded", function () {
-
     const filterButtons = document.querySelectorAll(".filter-btn");
     const projectCards = document.querySelectorAll(".project-card");
 
-    if (!filterButtons.length || !projectCards.length) {
-        return;
-    }
-
     filterButtons.forEach(function (button) {
-
         button.addEventListener("click", function () {
+            const selectedFilter = this.dataset.filter;
 
-            const filter = this.getAttribute("data-filter");
-
-            /* Remove active from all buttons */
-            filterButtons.forEach(function (btn) {
-                btn.classList.remove("active");
+            filterButtons.forEach(function (filterButton) {
+                const isActive = filterButton === button;
+                filterButton.classList.toggle("active", isActive);
+                filterButton.setAttribute("aria-pressed", String(isActive));
             });
 
-            /* Add active to clicked button */
-            this.classList.add("active");
-
-            /* Filter projects */
             projectCards.forEach(function (card) {
+                const categories = (card.dataset.category || "").split(/\s+/);
+                const shouldShow =
+                    selectedFilter === "all" || categories.includes(selectedFilter);
 
-                const category = card.getAttribute("data-category");
-
-                if (filter === "all" || category === filter) {
-
-                    card.classList.remove("hidden");
-
-                } else {
-
-                    card.classList.add("hidden");
-
-                }
-
+                card.classList.toggle("hidden", !shouldShow);
             });
-
         });
-
     });
-
 });
 </script>
 <script src="js/main.js"></script>
